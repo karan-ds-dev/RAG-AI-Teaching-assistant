@@ -1,0 +1,12 @@
+# Media and Data Folders
+audios/
+videos/
+jsons/
+
+# Large Model Files / Binaries
+*.joblib
+*.pkl
+
+# Local Logs / Rough Text Outputs
+response.txt
+prompt.txt
